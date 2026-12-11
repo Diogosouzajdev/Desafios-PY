@@ -2,7 +2,6 @@ valores = []
 pares = []
 impares = []
 resp = '[S/N]'
-num = ''
 while True:
     num = int(input('Digite um valor: '))
     valores.append(num)
